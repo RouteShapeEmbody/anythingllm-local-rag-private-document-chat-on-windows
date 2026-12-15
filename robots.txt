@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://routeshapeembody.github.io/anythingllm-local-rag-private-document-chat-on-windows/sitemap.xml
